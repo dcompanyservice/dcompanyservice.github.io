@@ -16,6 +16,7 @@
         <a href="/lastdrive/">Last Drive</a>
         <a href="/en/support/">Support</a>
         <a class="active" href="/lastdrive/privacy/">Privacy</a>
+        <a href="/lastdrive/delete-account/">Delete account</a>
       </nav>
     </div>
   </header>
@@ -29,17 +30,22 @@
   <p>Operator: Dcompany (디컴퍼니), game studio · Contact: <a href="mailto:contact@sector-31.com">contact@sector-31.com</a></p>
 
   <h2>2. Information we process</h2>
+  <p>Our game server stores the following information:</p>
   <ul>
-    <li><strong>Guest account identifier</strong> — a random identifier created by the game on your device to create and recognize your account. You can play without an email address, phone number or real name.</li>
-    <li><strong>Google / Apple account link (optional)</strong> — the account identifier and email address provided by Google or Apple when you choose to link your account (for Apple, a private relay address if you chose to hide your email). We never receive your password.</li>
-    <li><strong>Profile and game progress</strong> — your nickname, team, players, plays, match records, in-game items and settings, used to provide the game and save your progress.</li>
-    <li><strong>Purchases</strong> — if you buy in-game items, the receipt or transaction information provided by Google Play or the App Store, used to verify purchases and deliver items. We do not receive your payment card information.</li>
-    <li><strong>Error reports and server logs</strong> — device model, operating system, app version, error details, IP address and request information, used to keep the service working and secure.</li>
+    <li><strong>Device identifier</strong> — a random value created by the game, or a hashed value derived from ANDROID_ID (Android) or stored in the iOS keychain, used to create and recognize your guest account.</li>
+    <li><strong>Profile</strong> — your manager name and the representative face you choose in the game.</li>
+    <li><strong>Age band</strong> — whether you are under or over 18, used to apply the appropriate ad settings.</li>
+    <li><strong>Game progress</strong> — gems, coins, players, decks, campaign choices, match records and in-game currency logs.</li>
+    <li><strong>Friend match rooms</strong> — records of friend match rooms you create or join.</li>
+    <li><strong>Linked Google / Apple account (optional)</strong> — the unique account ID (sub) and email address provided by Google or Apple (for Apple, this may be a private relay address). The email is not shown in the game. We never receive your password.</li>
+    <li><strong>Apple refresh token</strong> — if you link Sign in with Apple, a refresh token kept only so we can revoke the authorization when you unlink or delete your account.</li>
+    <li><strong>Terms consent</strong> — the version, time and language of the terms you agreed to.</li>
+    <li><strong>Server access logs</strong> — IP address and request information recorded by our web server, used to keep the service working and secure.</li>
   </ul>
+  <p>Last Drive does not currently offer in-app purchases. If purchases are added later, we will verify receipts provided by Google Play or the App Store and will update this policy; we never receive your payment card information.</p>
   <p>We do not collect your real name, phone number, precise location, contacts or photos.</p>
-
   <h2>3. Google Sign-In (Google user data)</h2>
-  <p>Signing in with Google is optional. Last Drive uses Google Sign-In only to let you link your game account to your Google account so you can sign back in to the same game account on another device or after reinstalling the game.</p>
+  <p>Signing in with Google is optional. Last Drive uses Google Sign-In (Android Credential Manager / Google Sign-In SDK) only to let you link your game account to your Google account so you can sign back in to the same game account on another device or after reinstalling the game.</p>
   <ul>
     <li><strong>What we receive:</strong> only the basic sign-in information Google provides for the scopes openid, email and profile — your Google account identifier and email address in a signed ID token. We do not request access to your contacts, Drive, Gmail, calendar or any other Google data. We do not store your Google name or profile picture.</li>
     <li><strong>How we use it:</strong> only to identify your linked game account when you sign in. We do not use Google user data for advertising, profiling, selling, or training AI or machine learning models, and we do not use Google APIs or Google user data to generate AI images, including non-consensual intimate imagery.</li>
@@ -50,19 +56,23 @@
   <p>Last Drive's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
 
   <h2>4. Sign in with Apple</h2>
-  <p>Signing in with Apple is optional and is used only to link your game account. We receive your Apple user identifier and the email address you choose to share (which may be a private relay address). If you delete your account, we also revoke the Sign in with Apple authorization. You can stop using Sign in with Apple for Last Drive at any time in your Apple ID settings.</p>
+  <p>Signing in with Apple is optional and is used only to link your game account. We receive your Apple user identifier and the email address you choose to share (which may be a private relay address). We also keep a refresh token only so we can revoke the authorization; if you unlink or delete your account, we revoke the Sign in with Apple authorization. You can stop using Sign in with Apple for Last Drive at any time in your Apple ID settings.</p>
 
   <h2>5. Advertising and analytics</h2>
-  <p>If Last Drive shows ads or uses analytics tools, the providers (such as Google AdMob or Google Firebase) may process device identifiers and usage information under their own privacy policies. Where required, we ask for your consent before personalized ads are shown, and on iOS we ask for permission under App Tracking Transparency. This section will be updated with the specific providers before the game is released.</p>
-
+  <p>Last Drive currently does not use any third-party advertising, analytics or crash-reporting SDKs (for example, we do not use Google AdMob, Google Firebase or Crashlytics). If we introduce such services in the future, we will update this policy before they are used and, where required, ask for your consent (including App Tracking Transparency on iOS).</p>
   <h2>6. Deleting your account and data</h2>
-  <p>You can delete your account from the in-game settings, or by emailing <a href="mailto:contact@sector-31.com">contact@sector-31.com</a> with your in-game ID. When your account is deleted, your profile, game progress and linked Google/Apple information are deleted from our servers, except records we must keep by law (for example, purchase records).</p>
-
+  <p>In the game, go to <strong>[Settings] → [Account] → [Delete account]</strong>. Your account is permanently deleted 7 days after the request; until then you can cancel the deletion in Settings. If you cannot access the game, email <a href="mailto:contact@sector-31.com">contact@sector-31.com</a> with your in-game ID.</p>
+  <ul>
+    <li><strong>Deleted:</strong> your linked Google/Apple sign-in information (and the Apple authorization is revoked), profile, game progress and terms-consent records.</li>
+    <li><strong>Kept in anonymized form:</strong> currency and match records, which can no longer be linked to you, to prevent fraud.</li>
+    <li><strong>Kept as a hash only:</strong> whether the same Google/Apple account has already received the first-link reward, to prevent repeated reward abuse.</li>
+  </ul>
+  <p>See also: <a href="/lastdrive/delete-account/">How to delete your Last Drive account</a>.</p>
   <h2>7. Service providers and international transfer</h2>
   <p>Our servers are hosted by service providers that process data on our behalf. Information may be processed in the Republic of Korea and other countries where these providers operate.</p>
 
   <h2>8. Children</h2>
-  <p>Last Drive is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
+  <p>Last Drive is not directed at children under 13, and we do not knowingly collect personal information from children under 13.</p>
 
   <h2>9. Your rights</h2>
   <p>You can request access to, correction of, or deletion of your information by contacting us. We will respond within a reasonable time as required by applicable law.</p>
@@ -74,7 +84,7 @@
   <footer class="site-footer">
     <div class="inner">
       <div>© 2026 Dcompany. All rights reserved.</div>
-      <div><a href="/lastdrive/">Last Drive</a><a href="mailto:contact@sector-31.com">contact@sector-31.com</a></div>
+      <div><a href="/lastdrive/">Last Drive</a><a href="/lastdrive/delete-account/">Delete account</a><a href="mailto:contact@sector-31.com">contact@sector-31.com</a></div>
     </div>
   </footer>
 </body>
