@@ -56,7 +56,7 @@
   (function(){
     // 게임 API — 기본 실서버. ?api=test 는 테스트 서버(개발 확인용, 이 두 주소 외에는 받지 않는다).
     var q = new URLSearchParams(location.search);
-    var API = q.get('api') === 'test' ? 'https://49-247-130-11.sslip.io/api' : 'https://api.sector-31.com';
+    var API = 'https://api.sector-31.com';
     var ERR = {"ERR_BAD_ID": "ゲームIDをご確認ください（英数字4〜8文字）。", "ERR_BAD_CODE": "クーポンコードをご確認ください。", "ERR_NO_USER": "ゲームIDが見つかりません。", "ERR_NO_COUPON": "使用できないクーポンです。", "ERR_COUPON_USED": "すでに使用したクーポンです。", "ERR_COUPON_EXPIRED": "使用期間が終了したクーポンです。", "ERR_COUPON_NOT_STARTED": "まだ使用期間ではありません。", "ERR_COUPON_SOLD_OUT": "用意した数量がなくなりました。", "ERR_USER_BANNED": "利用が制限されているアカウントです。", "ERR_ACCOUNT_DELETING": "削除予約中のアカウントです。", "ERR_TOO_MANY": "試行回数が多すぎます。しばらくしてからお試しください。", "ERR_MAINTENANCE": "サーバーメンテナンス中です。終了後に再度お試しください。", "_": "しばらくしてから再度お試しください。"};
     var OK = "{nick} さんのメールボックスに報酬を送りました。ゲーム内のメールボックスをご確認ください。", BUSY = "確認中…", BTN = "報酬を受け取る";
     var idEl = document.getElementById('cp_id'), codeEl = document.getElementById('cp_code');

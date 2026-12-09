@@ -56,7 +56,7 @@
   (function(){
     // 게임 API — 기본 실서버. ?api=test 는 테스트 서버(개발 확인용, 이 두 주소 외에는 받지 않는다).
     var q = new URLSearchParams(location.search);
-    var API = q.get('api') === 'test' ? 'https://49-247-130-11.sslip.io/api' : 'https://api.sector-31.com';
+    var API = 'https://api.sector-31.com';
     var ERR = {"ERR_BAD_ID": "게임 ID를 확인해 주세요 (영문·숫자 4~8자).", "ERR_BAD_CODE": "쿠폰 코드를 확인해 주세요.", "ERR_NO_USER": "게임 ID를 찾을 수 없습니다.", "ERR_NO_COUPON": "사용할 수 없는 쿠폰입니다.", "ERR_COUPON_USED": "이미 사용한 쿠폰입니다.", "ERR_COUPON_EXPIRED": "사용 기간이 끝난 쿠폰입니다.", "ERR_COUPON_NOT_STARTED": "아직 사용 기간이 아닙니다.", "ERR_COUPON_SOLD_OUT": "준비된 수량이 모두 소진되었습니다.", "ERR_USER_BANNED": "이용이 제한된 계정입니다.", "ERR_ACCOUNT_DELETING": "삭제 예약된 계정입니다.", "ERR_TOO_MANY": "시도가 너무 많습니다. 잠시 후 다시 시도해 주세요.", "ERR_MAINTENANCE": "서버 점검 중입니다. 점검이 끝난 뒤 다시 시도해 주세요.", "_": "잠시 후 다시 시도해 주세요."};
     var OK = "{nick} 님의 우편함으로 보상을 보냈습니다. 게임에서 우편함을 확인해 주세요.", BUSY = "확인 중…", BTN = "보상 받기";
     var idEl = document.getElementById('cp_id'), codeEl = document.getElementById('cp_code');
